@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة عرض المستخدمين</title>
+   
+    <style>
+         body {
+            font-family: 'Times New Roman', Times, serif ;
+            background-image: url(ImgW/الباترن\ بلون\ الشركة\ الازرق.png);
+             background-size: cover;
+             padding: 20px;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+         .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #124076;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        .user-list {
+            list-style: none;
+            padding: 0;
+        }
+        .user-list li {
+            background: #f9f9ff;
+            margin-bottom: 15px;
+            padding: 15px 20px;
+            border-radius: 10px;
+            border-right: 4px solid #124076;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s;
+        }
+        
+        .user-list li:hover {
+            transform: translateX(-5px);
+            background: #edf2ff;
+        }
+        
+        .empty-message {
+            text-align: center;
+            color: #888;
+            font-style: italic;
+            padding: 30px;
+            background: #f9f9f9;
+            border-radius: 10px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 10px 20px;
+            background: #124076;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+        
+        .back-link:hover {
+            background: #0d2d55;
+        }
+        
+        .user-icon {
+            margin-left: 8px;
+            color: #124076;
+        }
+        
+        .email-icon {
+            margin-left: 8px;
+            color: #d9534f;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+     <script src="user.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>المستخدمون المسجلون</h1>
+        <ul id="userList" class="user-list"></ul>
+        <a href="page2.html" class="back-link">← رجوع إلى صفحة التسجيل</a>
+    </div>
+</body>
+</html>
